@@ -1,0 +1,9 @@
+# Direct runtime dependencies for BillTruth backend
+# Versions match the verified backend/.venv environment
+fastapi==0.168.5
+uvicorn==0.58.0
+pydantic==2.14.4
+httpx==0.29.0
+python-dotenv==1.2.5
+python-multipart==0.0.37
+sarvamai==0.1.52
