@@ -1,4 +1,3 @@
-@'
 # BillTruth
 
 **Understand your electricity bill. Find unusual changes. Know what to verify.**
@@ -48,10 +47,51 @@ BillTruth helps consumers extract, review, save and compare electricity bills, u
 
 ### Backend
 
-Run these commands from the project root:
+Open PowerShell in the project root:
 
 ```powershell
 cd backend
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+```
+
+Create a file named `.env` inside the `backend` folder:
+
+```env
+SARVAM_API_KEY=your_sarvam_api_key
+```
+
+Start the backend:
+
+```powershell
+python -m uvicorn main:app --reload
+```
+
+API documentation: http://127.0.0.1:8000/docs
+
+### Frontend
+
+Open another terminal in the project root:
+
+```powershell
+cd frontend
+npm install
+npm run dev
+```
+
+Open the local URL displayed by Vite.
+
+## Important Limitations
+
+- Extracted values should be reviewed before saving.
+- BillTruth does not certify that a bill is overcharged.
+- Tariff and subsidy eligibility must be verified against applicable official sources.
+- Missing values are not treated as confirmed zero values.
+- Monthly analytics depend on available billing dates.
+
+## Hackathon Track
+
+**Save More Money**
+
+Built with React, FastAPI, SQLite and Sarvam AI.
